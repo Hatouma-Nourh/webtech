@@ -5,18 +5,42 @@
 // 2.1 Maak variabelen voor je voornaam, je naam en je woonplaats.
 //     Toon: Hallo, ik ben Bert Sterkx en ik woon in Antwerpen.
 //     (met je eigen gegevens, in één template literal)
-
+const voornaam = "Hatouma-Nourh";
+const naam ="Touré";
+const stad = "Mechelen";
+const groet = 'Hallo, ik ben ${voornaam} ${naam} en ik woon in ${woonplaats}.';
+console.log(groet);
 
 // 2.2 Maak urenInEenDag, dagenInEenJaar en urenInEenJaar (die laatste bereken je).
 //     Toon: In een jaar zijn er 8760 uren.
+const urenInEenDag = "24";
+const dagenInEenJaar = "365";
+const urenInEenJaar = "8766";
+
+const berekening = urenInEenDag * dagenInEenJaar;
+const uren = 'In een jaar zijn er ${berekening} uren';
+console.log(uren);
 
 
 // 2.3 Bereken op dezelfde manier het aantal minuten in een decennium (reken met 365 dagen).
 //     Kies zelf goede namen. Toon: In een decennium zijn er ... minuten.
+const DagenInEenJaar = "365";
+const JarenInDecennium = '10';
+const UrenInEenJaar = "8766";
 
+const berekening2 = UrenInEenJaar * JarenInDecennium;
+const decennium = 'In een decennium zijn er ${berekening} uren';
+console.log(uren);
 
 // 2.4 Hoeveel seconden ben jij oud? Vertrek van je leeftijd in jaren.
 //     Toon: Ik ben ongeveer ... seconden oud.
+
+const Leeftijd = "18";
+const Dagenineenjaar = "8766";
+const secondenInEendag = "86400";
+
+const jaarinseconden = Leeftijd * DagenInEenJaar * secondenInEendag;
+const secondenoud = 'Ik ben ongeveer ${jaarinseconden} seconden jaar oud';
 
 
 // 2.5 Iemand is 912000000 seconden oud. Hoeveel volledige jaren is dat?
