@@ -2,11 +2,38 @@
 
 /* === tokens: a picture has no roles, so name each token after its colour === */
 :root {
-
+--crème:  hsl(42 70% 93%);
+--inkt: hsl(45 20% 15%);
+--marine: hsl(225 90% 32%);
+--geel: hsl(47 100% 50%);
+--zand: hsl(36 60% 88%);
+--rood: hsl(2 100% 61%);
+--blauw: hsl(224 80% 47%);
+--hemel: hsl(225 82% 57%);
+--wit: hsl(48 100% 98%);
+--zwart: hsl(0 0% 0%);
 }
 
 /* === the canvas: four columns that fill the window (4.5) === */
-
+.doek{
+    min-height: 100svh;
+    display: grid;
+    grid-template-columns: 10%, 24%, 6%, auto ;
+}
 /* === column 1: six dashes (8.3), bands and a corner (8.7) === */
+.snippers{
+    grid-template-rows: auto 7.5rem 18rem;
+    background-color: var(--crème);
+}
+
+.snippers span{
+    color: var(--inkt);
+    justify-content: center;
+    grid-template-rows: auto 7.5rem 18rem;
+}
+
+span:nth-child(1){
+
+}
 
 /* === column 2 to 4: one repeating gradient each (8.7) === */
